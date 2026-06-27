@@ -1,0 +1,45 @@
+
+-----------------
+Run
+Model : Logistic Regression
+Random State : 42
+Accuracy : 1.00
+Precision : 1.00
+Recall : 1.00
+F1 Score : 1.00
+
+-----------------
+Run
+Model : Logistic Regression
+Random State : 42
+Accuracy : 1.00
+Precision : 1.00
+Recall : 1.00
+F1 Score : 1.00
+
+-----------------
+Run
+Model : Logistic Regression
+Random State : 42
+Accuracy : 1.00
+Precision : 1.00
+Recall : 1.00
+F1 Score : 1.00
+
+-----------------
+Run
+Model : Logistic Regression
+Random State : 42
+Accuracy : 1.00
+Precision : 1.00
+Recall : 1.00
+F1 Score : 1.00
+
+-----------------
+Run
+Model : Logistic Regression
+Random State : 42
+Accuracy : 0.85
+Precision : 0.90
+Recall : 0.86
+F1 Score : 0.88

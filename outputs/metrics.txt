@@ -1,0 +1,7 @@
+Accuracy : 0.85
+Precision : 0.90
+Recall : 0.86
+F1 Score : 0.88
+Confusion Matrix:
+[[30  6]
+ [ 9 55]]
